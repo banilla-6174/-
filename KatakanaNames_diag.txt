@@ -1,5 +1,5 @@
-== build=r6 cultures=3 newly_applied=0 categories=0 renamed_kingdoms_or_rulers=0 run=60 ==
-[build] 2026-12-29-r6-live-kingdom-ruler
+== build=r7 cultures=4 newly_applied=0 categories=0 renamed_kingdoms_or_rulers=0 run=60 ==
+[build] 2026-12-29-r7-short-natural-names
 [World static fields]
 [World static properties]
 property: world : MapBox
@@ -10,7 +10,7 @@ property: world : MapBox
 [manager field] list type=System.Collections.Generic.List`1[[Culture, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
 [manager field] dict type=System.Collections.Generic.Dictionary`2[[System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Culture, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
 [manager field] _counter_recycled type=System.Int64
-[culture manager result] 3
+[culture manager result] 4
 [map member] kingdoms field -> KingdomManager
 [kingdom manager inspected] 4 renamed=0
-[summary] cultures_found=3 cultures_with_new_templates=0 categories_applied_this_run=0 renamed_kingdoms_or_rulers=0 tracked_cultures=3 run=60
+[summary] cultures_found=4 cultures_with_new_templates=0 categories_applied_this_run=0 renamed_kingdoms_or_rulers=0 tracked_cultures=4 run=60
